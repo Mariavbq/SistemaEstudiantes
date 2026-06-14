@@ -1,0 +1,14 @@
+C:\Users\Marivi\Tareas\Tarea 2\bin\Debug\net10.0\Tarea 2.exe
+C:\Users\Marivi\Tareas\Tarea 2\bin\Debug\net10.0\Tarea 2.deps.json
+C:\Users\Marivi\Tareas\Tarea 2\bin\Debug\net10.0\Tarea 2.runtimeconfig.json
+C:\Users\Marivi\Tareas\Tarea 2\bin\Debug\net10.0\Tarea 2.dll
+C:\Users\Marivi\Tareas\Tarea 2\bin\Debug\net10.0\Tarea 2.pdb
+C:\Users\Marivi\Tareas\Tarea 2\obj\Debug\net10.0\Tarea 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Marivi\Tareas\Tarea 2\obj\Debug\net10.0\Tarea 2.AssemblyInfoInputs.cache
+C:\Users\Marivi\Tareas\Tarea 2\obj\Debug\net10.0\Tarea 2.AssemblyInfo.cs
+C:\Users\Marivi\Tareas\Tarea 2\obj\Debug\net10.0\Tarea 2.csproj.CoreCompileInputs.cache
+C:\Users\Marivi\Tareas\Tarea 2\obj\Debug\net10.0\Tarea 2.dll
+C:\Users\Marivi\Tareas\Tarea 2\obj\Debug\net10.0\refint\Tarea 2.dll
+C:\Users\Marivi\Tareas\Tarea 2\obj\Debug\net10.0\Tarea 2.pdb
+C:\Users\Marivi\Tareas\Tarea 2\obj\Debug\net10.0\Tarea 2.genruntimeconfig.cache
+C:\Users\Marivi\Tareas\Tarea 2\obj\Debug\net10.0\ref\Tarea 2.dll
